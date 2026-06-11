@@ -19,7 +19,7 @@
 
         <ul class="dropdown-menu">
           <li class="active">
-            <a class="nav-link" href="{{ url('/panel_control') }}">
+            <a class="nav-link" href="{{ url('/panel_control/dashboard') }}">
               {{ __('messages.search_movies') }}
             </a>
           </li>
